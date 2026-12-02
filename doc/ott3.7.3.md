@@ -1,6 +1,6 @@
 # Open Tree of Life reference taxonomy version 3.7
 
-Version 3.7 draft 3 was generated on 20 June, 2025.
+Version 3.7 draft 3 was generated on 20 December, 2025.
 
 ## Download
 
